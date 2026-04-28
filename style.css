@@ -1,0 +1,52 @@
+
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: rgb(2, 52, 39);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            
+
+        }
+        .card{
+            display: flex;
+            flex-direction: column;
+            align-content: center;
+            text-align: center;
+            
+            background-color: white;
+            width: 400px;
+            height: fit-content;
+            border-radius: 10px;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+        #btn{
+
+margin: 8px auto 0;
+background-color: rgb(2, 52, 39);
+color: white;
+border-radius: 8px;
+border: none;
+padding: 5px 8px;
+padding: 10px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+width: 50%;         
+  
+        }
+        #btn:hover {
+    background-color: rgb(4, 80, 60);
+}
+        #input{
+            width: 80%;
+            margin: 0 auto;
+            padding: 8px;
+        }
+        #heading{
+            color:rgb(2, 52, 39); 
+        }
+        #subheading{
+            margin-top: 0px;
+        }
